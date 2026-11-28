@@ -9,7 +9,7 @@ Transformo experiência em negócios, dados e inteligência artificial em soluç
 [Portfólio profissional](https://portfolio-update-buddy.lovable.app/) · [LinkedIn](https://www.linkedin.com/in/marcusguedes/) · [Contato](mailto:marcusguedes@primeperformancedigital.com.br)
 
 
-## English overview
+## English Overview
 
 I combine experience in business management, operations, marketing and strategy with data analytics, AI and automation. My approach starts with the business problem, evaluates evidence and defines practical actions and performance indicators. The featured projects below illustrate this multidisciplinary portfolio.
 
